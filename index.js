@@ -23,7 +23,6 @@ app.get('/users/:id', (req, res) => {
   res.json(user);
 });
 
-
 app.post('/users', (req, res) => {
   const { nome, email } = req.body;
 
