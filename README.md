@@ -105,5 +105,3 @@ Durante o desenvolvimento deste projeto, pratiquei conceitos fundamentais de Bac
 **Pamela Carvalho**
 
 Estudante de Desenvolvimento de Sistemas | Em constante aprendizado em Front-end e Back-end.
-
-[GitHub](https://github.com/Pamcarvalho0)
